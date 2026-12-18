@@ -7,7 +7,12 @@
 
 The two variants differ only in the name on the front. Lid, base and keys are the same in both folders.
 
-![meshcore case](meshcore/images/heltec_v4_rev7_preview_meshcore.png)
+| Meshtastic | MeshCore |
+| --- | --- |
+| ![Meshtastic case](meshtastic/images/heltec_v4_rev7_render_meshtastic.png) | ![MeshCore case](meshcore/images/heltec_v4_rev7_render_meshcore.png) |
+| ![Meshtastic case, front](meshtastic/images/heltec_v4_rev7_front_meshtastic.png) | ![MeshCore case, front](meshcore/images/heltec_v4_rev7_front_meshcore.png) |
+
+Renders made in Blender from the OpenSCAD source. The screens show the stock home screens of Meshtastic 2.7 and MeshCore companion 1.19 with example values.
 
 The case stands upright on a shelf or desk. It is screwless: the board clicks in, the back lid slides in from the top and clicks, and the base plate slides on from the front and clicks. The name and the P / R labels are printed as a white inlay in the first layers.
 
@@ -17,7 +22,7 @@ Each variant has the same layout:
 | --- | --- |
 | `stl/` | Ready-to-print STL files, already in print orientation |
 | `source/` | OpenSCAD source (parametric) |
-| `images/` | Render and print layout |
+| `images/` | Renders and print layout |
 
 ## Parts
 
