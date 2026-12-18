@@ -76,7 +76,7 @@ Without a multi-colour printer, print the body alone. The letters are then engra
 
 ## Source
 
-The OpenSCAD file is parametric. Set `part` to `body`, `inlay`, `lid`, `base`, `key_prg`, `key_rst` or `assembly`, and `label` to the name you want on the front. The labels need the font Inter (Bold) installed.
+The OpenSCAD file is parametric. Set `part` to `body`, `inlay`, `lid`, `base`, `key_prg`, `key_rst` or `assembly`, and `label` to the name you want on the front. The labels need the font Inter (Bold) installed. Inter is free under the SIL Open Font License.
 
 ## Related projects
 

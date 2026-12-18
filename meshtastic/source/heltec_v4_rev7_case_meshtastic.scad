@@ -3,6 +3,9 @@
 //  Version 3: screwless, sturdier, detachable base
 //  Rev 4: window 1.2 mm left, USB-C opening 0.7 mm lower and wider,
 //         snap fingers at the left board corners behind PRG / RST
+//  Rev 5: bigger finger noses reaching toward the buttons, rigid end stops
+//         at both right board corners (USB plug can no longer push the board),
+//         SMA jack moved right next to the GPS bay so a 9 cm pigtail reaches
 //  Rev 6: labels in Inter, P / R next to the keys;
 //         buttons are separate plunger keys (no pins, no spring arms), rear
 //         frame without top bar and with only 1.4 mm overhang (no supports),
@@ -11,9 +14,6 @@
 //         and bigger lid detents; shallower GPS shelf; base click notch
 //         moved clear of the lid groove; P / R 4.5 mm; white letter inlay
 //         part for multi-colour printing; chamfered key holes
-//  Rev 5: bigger finger noses reaching toward the buttons, rigid end stops
-//         at both right board corners (USB plug can no longer push the board),
-//         SMA jack moved right next to the GPS bay so a 9 cm pigtail reaches
 //
 //  - USB-C power from the left side, no battery
 //  - SMA bulkhead on top (left) for the straight kit antenna
