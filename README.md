@@ -14,6 +14,16 @@ The two variants differ only in the name on the front. Lid, base and keys are th
 
 Renders made in Blender from the OpenSCAD source. The screens show the stock home screens of Meshtastic 2.7 and MeshCore companion 1.19 with example values.
 
+### Without the base
+
+The case also stands on its own without the base plate, for example with the USB-C cable plugged in from the side.
+
+| Meshtastic | MeshCore |
+| --- | --- |
+| ![Meshtastic case with USB-C cable](meshtastic/images/heltec_v4_rev7_render_usb_meshtastic.png) | ![MeshCore case with USB-C cable](meshcore/images/heltec_v4_rev7_render_usb_meshcore.png) |
+| ![Meshtastic case without base](meshtastic/images/heltec_v4_rev7_render_nobase_meshtastic.png) | ![MeshCore case without base](meshcore/images/heltec_v4_rev7_render_nobase_meshcore.png) |
+| ![Meshtastic case without base, front](meshtastic/images/heltec_v4_rev7_front_nobase_meshtastic.png) | ![MeshCore case without base, front](meshcore/images/heltec_v4_rev7_front_nobase_meshcore.png) |
+
 The case stands upright on a shelf or desk. It is screwless: the board clicks in, the back lid slides in from the top and clicks, and the base plate slides on from the front and clicks. The name and the P / R labels are printed as a white inlay in the first layers.
 
 Each variant has the same layout:
