@@ -15,7 +15,8 @@
 //         moved clear of the lid groove; P / R 4.5 mm; white letter inlay
 //         part for multi-colour printing; chamfered key holes
 //  Rev 8: technical markings "MT 868" / "MC 868" instead of project names;
-//         optional base as wide as the case, with a shadow gap at the joint
+//         optional base as wide as the case, with a shadow gap at the joint;
+//         stiffer snap fingers behind P and R (they take the key force)
 //
 //  - USB-C power from the left side, no battery
 //  - SMA bulkhead on top (left) for the straight kit antenna
@@ -325,15 +326,15 @@ module beam_relief(b) {
 // Snap fingers at the left board corners (behind PRG and RST). They rise from
 // the front wall next to the board's left edge, bend toward the side wall when
 // the board is pushed in, and hook 0.6 mm over the back of the board.
-fing_t  = 1.0;     // thickness in X (bending direction)
-fing_ov = 0.9;     // hook overlap onto the board
+fing_t  = 1.3;     // thickness in X (bending direction); rev 8: 1.0 -> 1.3, 2.2x stiffer
+fing_ov = 1.1;     // hook overlap onto the board; rev 8: 0.9 -> 1.1
 fing_root = 1.6;   // finger root sunk into the front wall (longer = softer)
 // band measured from the board edge: PRG side has free space up to ~5 mm,
 // RST side has a connector from 3.75 mm, so that band stays below 3.5 mm
 // STEP model: the left end is straight from 2.16 mm (corner chamfer) to 7.4 mm
 // from each long edge; the battery / solar connectors start 6.0 mm in
-fing_band_prg = [2.4, 5.6];
-fing_band_rst = [2.4, 5.6];
+fing_band_prg = [2.3, 5.6];   // rev 8: 3.2 -> 3.3 mm (corner chamfer ends at 2.16)
+fing_band_rst = [2.3, 5.6];
 module corner_finger(top) {
     b  = top ? fing_band_prg : fing_band_rst;
     z0 = top ? bz0 + pcb_w - b[1] : bz0 + b[0];
