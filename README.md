@@ -2,29 +2,29 @@
 
 3D-printable desk cases for the Heltec WiFi LoRa 32 V4.3 (ESP32-S3, SX1262) with the L76K GPS module, in two variants:
 
-- [`meshtastic/`](meshtastic/) for nodes running Meshtastic firmware
+- [`meshtastic/`](meshtastic/) for nodes running Meshtastic® firmware
 - [`meshcore/`](meshcore/) for nodes running MeshCore firmware
 
-The two variants differ only in the name on the front. Lid, base and keys are the same in both folders.
+The two variants differ only in the technical marking on the front: **MT 868** on the Meshtastic case and **MC 868** on the MeshCore case, so each node can be told apart at first sight. Lid, base and keys are the same in both folders.
 
 | Meshtastic | MeshCore |
 | --- | --- |
-| ![Meshtastic case](meshtastic/images/heltec_v4_rev7_render_meshtastic.png) | ![MeshCore case](meshcore/images/heltec_v4_rev7_render_meshcore.png) |
-| ![Meshtastic case, front](meshtastic/images/heltec_v4_rev7_front_meshtastic.png) | ![MeshCore case, front](meshcore/images/heltec_v4_rev7_front_meshcore.png) |
+| ![Meshtastic case](meshtastic/images/heltec_v4_rev7_render_nobase_meshtastic.png) | ![MeshCore case](meshcore/images/heltec_v4_rev7_render_nobase_meshcore.png) |
+| ![Meshtastic case, front](meshtastic/images/heltec_v4_rev7_front_nobase_meshtastic.png) | ![MeshCore case, front](meshcore/images/heltec_v4_rev7_front_nobase_meshcore.png) |
+| ![Meshtastic case with USB-C cable](meshtastic/images/heltec_v4_rev7_render_usb_meshtastic.png) | ![MeshCore case with USB-C cable](meshcore/images/heltec_v4_rev7_render_usb_meshcore.png) |
 
 Renders made in Blender from the OpenSCAD source. The screens show the stock home screens of Meshtastic 2.7 and MeshCore companion 1.19 with example values.
 
-### Without the base
+### Optional base plate
 
-The case also stands on its own without the base plate, for example with the USB-C cable plugged in from the side.
+The case stands on its own. The optional base plate slides on from the front. It is as wide as the case and adds weight low down plus 22 mm of depth at the back, so the case is harder to tip over. A narrow shadow gap marks the joint.
 
 | Meshtastic | MeshCore |
 | --- | --- |
-| ![Meshtastic case with USB-C cable](meshtastic/images/heltec_v4_rev7_render_usb_meshtastic.png) | ![MeshCore case with USB-C cable](meshcore/images/heltec_v4_rev7_render_usb_meshcore.png) |
-| ![Meshtastic case without base](meshtastic/images/heltec_v4_rev7_render_nobase_meshtastic.png) | ![MeshCore case without base](meshcore/images/heltec_v4_rev7_render_nobase_meshcore.png) |
-| ![Meshtastic case without base, front](meshtastic/images/heltec_v4_rev7_front_nobase_meshtastic.png) | ![MeshCore case without base, front](meshcore/images/heltec_v4_rev7_front_nobase_meshcore.png) |
+| ![Meshtastic case with base](meshtastic/images/heltec_v4_rev7_render_meshtastic.png) | ![MeshCore case with base](meshcore/images/heltec_v4_rev7_render_meshcore.png) |
+| ![Meshtastic case with base, front](meshtastic/images/heltec_v4_rev7_front_meshtastic.png) | ![MeshCore case with base, front](meshcore/images/heltec_v4_rev7_front_meshcore.png) |
 
-The case stands upright on a shelf or desk. It is screwless: the board clicks in, the back lid slides in from the top and clicks, and the base plate slides on from the front and clicks. The name and the P / R labels are printed as a white inlay in the first layers.
+The case stands upright on a shelf or desk. It is screwless: the board clicks in, the back lid slides in from the top and clicks, and the optional base plate slides on from the front and clicks. The marking and the P / R labels are printed as a white inlay in the first layers.
 
 Each variant has the same layout:
 
@@ -41,7 +41,7 @@ Each variant has the same layout:
 | `heltec_v4_rev7_body_<variant>.stl` | 1 | black | front face down |
 | `heltec_v4_rev7_inlay_<variant>.stl` | 1 | white | load together with the body (see below) |
 | `heltec_v4_rev7_lid.stl` | 1 | black | flat, outside face down |
-| `heltec_v4_rev7_base.stl` | 1 | black | standing on its front face |
+| `heltec_v4_rev7_base.stl` | 1 (optional) | black | standing on its front face |
 | `heltec_v4_rev7_key_prg.stl` | 1 | white | upright, on the cone tip |
 | `heltec_v4_rev7_key_rst.stl` | 1 | black | upright, on the cone tip |
 
@@ -63,7 +63,7 @@ Tested on an Anycubic Kobra S1 with ACE Pro, Anycubic Slicer Next (OrcaSlicer ba
 
 Extra settings per part:
 
-- Base: 5 mm brim. It stands tall on a narrow foot, ideally print it on the same plate as a case.
+- Base (optional): 100 % infill, so it adds weight (about 33 g in PETG). 5 mm brim. It stands tall on a narrow foot, ideally print it on the same plate as a case.
 - Keys: about 3 mm brim, minimum layer time about 8 s, 0.12 mm layer height for a smooth dome. Print several at once.
 - Lid: ironing on the topmost surface (flow about 10%, spacing 0.1 to 0.15 mm, about 30 mm/s) for a smooth inner face.
 
@@ -86,12 +86,12 @@ Without a multi-colour printer, print the body alone. The letters are then engra
 - USB-C: opening on the left side, for power. No battery space, the case is for mains-powered stationary nodes.
 - Keys: P (PRG) is the white domed key, 1.5 mm proud. R (RST) is flush with the front, so it is not pressed by accident.
 - Lid: slides down into the side grooves from the top and clicks into two detents.
-- Base: slides on from the front on a dovetail and clicks in. The groove is hidden under the case, so the case also looks clean without the base.
+- Base (optional): slides on from the front on a dovetail and clicks in. The groove is hidden under the case, so the case also looks clean without the base.
 - Screws: none.
 
 ## Source
 
-The OpenSCAD file is parametric. Set `part` to `body`, `inlay`, `lid`, `base`, `key_prg`, `key_rst` or `assembly`, and `label` to the name you want on the front. The labels need the font Inter (Bold) installed. Inter is free under the SIL Open Font License.
+The OpenSCAD file is parametric. Set `part` to `body`, `inlay`, `lid`, `base`, `key_prg`, `key_rst` or `assembly`, and `label` to the marking you want on the front. The default is `"MT 868"` or `"MC 868"`; any short text works, for example `"MT 915"` for a 915 MHz node or `"NODE 1"`. Font and size stay the same. The labels need the font Inter (Bold) installed. Inter is free under the SIL Open Font License.
 
 ## Related projects
 
@@ -109,7 +109,10 @@ remixes under the same licence.
 
 ## Trademarks
 
-Meshtastic® is a registered trademark of Meshtastic LLC. MeshCore is the name of the
-MeshCore project. Heltec is a trademark of Heltec Automation. The names are used here
-only to describe compatibility. This project is not affiliated with or endorsed by any
-of them. Trademarks and logos are not covered by the CC BY-SA licence above.
+Meshtastic® is a registered trademark of Meshtastic LLC. Meshtastic software components are released under various licenses, see GitHub for details. No warranty is provided - use at your own risk.
+
+This project is not affiliated with or endorsed by Meshtastic LLC. Learn more about Meshtastic at [meshtastic.org](https://meshtastic.org).
+
+MeshCore is the name of the MeshCore project. Heltec is a trademark of Heltec Automation. These names are used only to describe compatibility, and this project is not affiliated with or endorsed by them.
+
+The CC BY-SA 4.0 licence covers the case design only. It does not cover the Meshtastic, MeshCore or Heltec names or logos. The cases carry no project logo or name, only the technical marking.

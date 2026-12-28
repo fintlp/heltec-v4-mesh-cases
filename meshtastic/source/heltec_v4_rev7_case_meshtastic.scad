@@ -14,6 +14,8 @@
 //         and bigger lid detents; shallower GPS shelf; base click notch
 //         moved clear of the lid groove; P / R 4.5 mm; white letter inlay
 //         part for multi-colour printing; chamfered key holes
+//  Rev 8: technical markings "MT 868" / "MC 868" instead of project names;
+//         optional base as wide as the case, with a shadow gap at the joint
 //
 //  - USB-C power from the left side, no battery
 //  - SMA bulkhead on top (left) for the straight kit antenna
@@ -29,7 +31,7 @@
 //    Z = bottom -> top (0 = inside of bottom wall)
 //
 //  part  = "body" | "inlay" | "lid" | "base" | "key_prg" | "key_rst" | "assembly"
-//  label = "meshtastic" | "meshcore" (or any short name)
+//  label = "MT 868" | "MC 868" (or any short text)
 //  Font: Inter Bold must be installed for the labels.
 //  Print: body face down (front on the bed), lid flat (outside down),
 //         base standing on its front face, keys upright. No supports.
@@ -37,7 +39,7 @@
 // =====================================================================
 
 part  = "assembly";
-label = "meshtastic";        // small lowercase label, e.g. "meshcore"
+label = "MT 868";           // technical marking, any short text (e.g. "MT 915", "NODE 1")
 label_size = 4;
 label_font = "Inter:style=Bold";     // rev 6: Inter
 key_label_size = 4.5;                // "P" and "R" next to the keys
@@ -85,7 +87,9 @@ rail_top = 34;     // rail width where it meets the body
 rail_h   = 3.0;
 rail_ang = 40;     // flank angle from vertical (<= 45 prints without support)
 base_t   = 7.0;
-base_side = 6;
+base_side = 0;     // rev 8: as wide as the case (was 6)
+gap_h    = 1.0;    // rev 8: shadow gap round the foot's top edge, height
+gap_d    = 1.5;    //        and depth, so the joint shows from the front
 base_back = 22;
 dv_clr   = 0.25;
 
@@ -476,7 +480,16 @@ module base() {
     rtop = base_ztop + rail_h;           // top of the rail
     difference() {
         union() {
-            rbox(base_x0, base_x1, base_ztop - base_t, base_ztop, base_y0, base_y1, 2);
+            difference() {
+                rbox(base_x0, base_x1, base_ztop - base_t, base_ztop, base_y0, base_y1, 2);
+                // shadow gap: the top gap_h mm are inset by gap_d on all four sides
+                difference() {
+                    translate([base_x0 - 1, base_y0 - 1, base_ztop - gap_h])
+                        cube([base_x1 - base_x0 + 2, base_y1 - base_y0 + 2, gap_h + 1]);
+                    translate([base_x0 + gap_d, base_y0 + gap_d, base_ztop - gap_h - 1])
+                        cube([base_x1 - base_x0 - 2*gap_d, base_y1 - base_y0 - 2*gap_d, gap_h + 2]);
+                }
+            }
             // dovetail rail, ends flush with the case back; front end cut at 45
             // degrees so it prints without support when the base stands on its front
             difference() {
