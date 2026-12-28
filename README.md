@@ -49,7 +49,7 @@ All STL files are already in print orientation. Do not rotate them, and never mo
 
 ## Print settings
 
-Tested on an Anycubic Kobra S1 with ACE Pro, Anycubic Slicer Next (OrcaSlicer based), 0.4 mm nozzle, textured PEI plate.
+Settings for an Anycubic Kobra S1 with ACE Pro, Anycubic Slicer Next (OrcaSlicer based), 0.4 mm nozzle, textured PEI plate.
 
 - Material: PETG for all parts. The lid, base and board clips flex, PLA can crack.
 - Layer height 0.2 mm, first layer 0.2 mm
