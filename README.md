@@ -20,9 +20,9 @@ The node cases belong to the same design family as the [Mesh Monitor Station](ht
 
 | Meshtastic | MeshCore |
 | --- | --- |
-| ![Meshtastic case](meshtastic/images/heltec_v4_rev7_render_nobase_meshtastic.png) | ![MeshCore case](meshcore/images/heltec_v4_rev7_render_nobase_meshcore.png) |
-| ![Meshtastic case, front](meshtastic/images/heltec_v4_rev7_front_nobase_meshtastic.png) | ![MeshCore case, front](meshcore/images/heltec_v4_rev7_front_nobase_meshcore.png) |
-| ![Meshtastic case with USB-C cable](meshtastic/images/heltec_v4_rev7_render_usb_meshtastic.png) | ![MeshCore case with USB-C cable](meshcore/images/heltec_v4_rev7_render_usb_meshcore.png) |
+| ![Meshtastic case](meshtastic/images/heltec_v4_rev8_render_nobase_meshtastic.png) | ![MeshCore case](meshcore/images/heltec_v4_rev8_render_nobase_meshcore.png) |
+| ![Meshtastic case, front](meshtastic/images/heltec_v4_rev8_front_nobase_meshtastic.png) | ![MeshCore case, front](meshcore/images/heltec_v4_rev8_front_nobase_meshcore.png) |
+| ![Meshtastic case with USB-C cable](meshtastic/images/heltec_v4_rev8_render_usb_meshtastic.png) | ![MeshCore case with USB-C cable](meshcore/images/heltec_v4_rev8_render_usb_meshcore.png) |
 
 Renders made in Blender from the OpenSCAD source. The screens show the stock home screens of Meshtastic 2.7 and MeshCore companion 1.19 with example values.
 
@@ -32,8 +32,8 @@ The case stands on its own. The optional base plate slides on from the front. It
 
 | Meshtastic | MeshCore |
 | --- | --- |
-| ![Meshtastic case with base](meshtastic/images/heltec_v4_rev7_render_meshtastic.png) | ![MeshCore case with base](meshcore/images/heltec_v4_rev7_render_meshcore.png) |
-| ![Meshtastic case with base, front](meshtastic/images/heltec_v4_rev7_front_meshtastic.png) | ![MeshCore case with base, front](meshcore/images/heltec_v4_rev7_front_meshcore.png) |
+| ![Meshtastic case with base](meshtastic/images/heltec_v4_rev8_render_meshtastic.png) | ![MeshCore case with base](meshcore/images/heltec_v4_rev8_render_meshcore.png) |
+| ![Meshtastic case with base, front](meshtastic/images/heltec_v4_rev8_front_meshtastic.png) | ![MeshCore case with base, front](meshcore/images/heltec_v4_rev8_front_meshcore.png) |
 
 The case stands upright on a shelf or desk. It is screwless: the board clicks in, the back lid slides in from the top and clicks, and the optional base plate slides on from the front and clicks. The marking and the P / R labels are printed as a white inlay in the first layers.
 
@@ -49,12 +49,12 @@ Each variant has the same layout:
 
 | File | Qty per case | Colour | Orientation on the plate |
 | --- | --- | --- | --- |
-| `heltec_v4_rev7_body_<variant>.stl` | 1 | black | front face down |
-| `heltec_v4_rev7_inlay_<variant>.stl` | 1 | white | load together with the body (see below) |
-| `heltec_v4_rev7_lid.stl` | 1 | black | flat, outside face down |
-| `heltec_v4_rev7_base.stl` | 1 (optional) | black | standing on its front face |
-| `heltec_v4_rev7_key_prg.stl` | 1 | white | upright, on the cone tip |
-| `heltec_v4_rev7_key_rst.stl` | 1 | black | upright, on the cone tip |
+| `heltec_v4_rev8_body_<variant>.stl` | 1 | black | front face down |
+| `heltec_v4_rev8_inlay_<variant>.stl` | 1 | white | load together with the body (see below) |
+| `heltec_v4_rev8_lid.stl` | 1 | black | flat, outside face down |
+| `heltec_v4_rev8_base.stl` | 1 (optional) | black | standing on its front face |
+| `heltec_v4_rev8_key_prg.stl` | 1 | white | upright, on the cone tip |
+| `heltec_v4_rev8_key_rst.stl` | 1 | black | upright, on the cone tip |
 
 All STL files are already in print orientation. Do not rotate them, and never move the inlay apart from its body.
 
