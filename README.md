@@ -7,6 +7,17 @@
 
 The two variants differ only in the technical marking on the front: **MT 868** on the Meshtastic case and **MC 868** on the MeshCore case, so each node can be told apart at first sight. Lid, base and keys are the same in both folders.
 
+## Part of the Mesh Monitor Station family
+
+The node cases belong to the same design family as the [Mesh Monitor Station](https://github.com/fintlp/mesh-monitor-station) and [its case](https://github.com/fintlp/mesh-monitor-station#cases): black, with white lettering flush with the front. Here an MT 868 node stands beside the station and a Radtel RT-950 Pro handheld.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/station-family-night.jpg">
+  <img src="images/station-family-day.jpg" alt="Mesh Monitor Station on its stand, with a Radtel RT-950 Pro handheld on the left and an MT 868 node in this case on the right">
+</picture>
+
+## The cases
+
 | Meshtastic | MeshCore |
 | --- | --- |
 | ![Meshtastic case](meshtastic/images/heltec_v4_rev7_render_nobase_meshtastic.png) | ![MeshCore case](meshcore/images/heltec_v4_rev7_render_nobase_meshcore.png) |
@@ -113,6 +124,6 @@ Meshtastic® is a registered trademark of Meshtastic LLC. Meshtastic software co
 
 This project is not affiliated with or endorsed by Meshtastic LLC. Learn more about Meshtastic at [meshtastic.org](https://meshtastic.org).
 
-MeshCore is the name of the MeshCore project. Heltec is a trademark of Heltec Automation. These names are used only to describe compatibility, and this project is not affiliated with or endorsed by them.
+MeshCore is the name of the MeshCore project. Heltec is a trademark of Heltec Automation, and Radtel is a trademark of its owner. These names are used only descriptively, and this project is not affiliated with or endorsed by them.
 
 The CC BY-SA 4.0 licence covers the case design only. It does not cover the Meshtastic, MeshCore or Heltec names or logos. The cases carry no project logo or name, only the technical marking.
